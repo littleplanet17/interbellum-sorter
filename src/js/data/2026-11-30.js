@@ -54,6 +54,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "The Blue Caterpillar",
+    img: "wonderasha.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Kay",
+    img: "b02.png",
+    opts: {
+      verses: ["KV"],
+      notfemale: true 
+    }
+  },
+  {
     name: "Mish",
     img: "02mish.png",
     opts: {
@@ -74,6 +90,22 @@ dataSet[dataSetVersion].characterData = [
     img: "cibimiskolor.png",
     opts: {
       verses: ["WW"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "The Knave of Hearts",
+    img: "wondermis.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Arthur",
+    img: "b01.png",
+    opts: {
+      verses: ["KV"],
       notfemale: true 
     }
   },
@@ -270,6 +302,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "The March Hare",
+    img: "wonderted.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Gawain",
+    img: "b04.png",
+    opts: {
+      verses: ["KV"],
+      notfemale: true 
+    }
+  },
+  {
     name: "Char",
     img: "11char.png",
     opts: {
@@ -294,6 +342,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "The Queen of Hearts",
+    img: "wonderchar.png",
+    opts: {
+      verses: ["WV"],
+      notmale: true 
+    }
+  },
+  {
+    name: "Bedivere",
+    img: "b03.png",
+    opts: {
+      verses: ["KV"],
+      notmale: true 
+    }
+  },
+  {
     name: "Mur",
     img: "12mur.png",
     opts: {
@@ -314,6 +378,22 @@ dataSet[dataSetVersion].characterData = [
     img: "cibimurkolor.png",
     opts: {
       verses: ["WW"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "The Chesire Cat",
+    img: "wondermur.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Merlin",
+    img: "b05.png",
+    opts: {
+      verses: ["KV"],
       notfemale: true 
     }
   },
@@ -361,6 +441,22 @@ dataSet[dataSetVersion].characterData = [
     img: "cibibaykolor.png",
     opts: {
       verses: ["WW"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "The White Rabbit",
+    img: "wonderbay.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Percival",
+    img: "b08.png",
+    opts: {
+      verses: ["KV"],
       notfemale: true 
     }
   },
@@ -461,6 +557,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "The Mad Hatter",
+    img: "wondersen.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Galahad",
+    img: "b07.png",
+    opts: {
+      verses: ["KV"],
+      notfemale: true 
+    }
+  },
+  {
     name: "Darus",
     img: "19darus.png",
     opts: {
@@ -481,6 +593,22 @@ dataSet[dataSetVersion].characterData = [
     img: "cibidaruskolor.png",
     opts: {
       verses: ["WW"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "The King of Hearts",
+    img: "wonderdar.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Lancelot",
+    img: "b10.png",
+    opts: {
+      verses: ["KV"],
       notfemale: true 
     }
   },
@@ -581,6 +709,22 @@ dataSet[dataSetVersion].characterData = [
     }
   },
   {
+    name: "The Alice",
+    img: "wonderman.png",
+    opts: {
+      verses: ["WV"],
+      notmale: true 
+    }
+  },
+  {
+    name: "Nimue",
+    img: "b06.png",
+    opts: {
+      verses: ["KV"],
+      notmale: true 
+    }
+  },
+  {
     name: "Klo",
     img: "24klo.png",
     opts: {
@@ -602,6 +746,22 @@ dataSet[dataSetVersion].characterData = [
     opts: {
       verses: ["WW"],
       notmale: true 
+    }
+  },
+  {
+    name: "The Dormouse",
+    img: "wonderklo.png",
+    opts: {
+      verses: ["WV"],
+      notfemale: true 
+    }
+  },
+  {
+    name: "Mordred",
+    img: "b09.png",
+    opts: {
+      verses: ["KV"],
+      notfemale: true 
     }
   }
 ];
