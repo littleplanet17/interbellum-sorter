@@ -6,7 +6,7 @@ dataSet[dataSetVersion].options = [
     name: "Filter by Verses",
     key: "verses",
     tooltip: "Check this to restrict to certain verses.",
-    checked: false,
+    checked: true,
     sub: [
       { name: "Interbellum", key: "IB" },
       { name: "Potterverse", key: "WW" },
