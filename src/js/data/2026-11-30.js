@@ -20,13 +20,13 @@ dataSet[dataSetVersion].options = [
     name: "Male Characters Only",
     key: "notfemale",
     tooltip: "Check this to remove all non-female characters.",
-	  checked: false
+	checked: false
   },
   {
     name: "Female Characters Only",
     key: "notmale",
     tooltip: "Check this to remove all non-male characters.",
-	  checked: false
+	checked: false
   }
 ];
 
